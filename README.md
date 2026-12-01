@@ -156,4 +156,4 @@ says the same in plain language.
 
 ## License
 
-AGPL-3.0-or-later © Alex Perrault. See [LICENSE](LICENSE).
+AGPL-3.0 © Alex Perrault. See [LICENSE](LICENSE).
